@@ -1,0 +1,52 @@
+{
+ "sheets": [
+  "11SSQWZuX9HLARG87Hf5lEiBi7ksDKyAu7Rh2NJx-5hg",
+  "1IEG5ko7XfSY-Ir9KkZK4G2K--ILPvF59",
+  "1PLkg3ZKPrj3XsUKZvbg4CziuwCAbOc-kEvIaJnc0fIA",
+  "1TBj7WZqjNbmQHI5y9xf2iI_NWvD-i7XO",
+  "1bIcOaogNGC5LBik9Tu7qCmEkKMerGs-GtQ9HViW-kxU",
+  "1pprMG7uLUCsZAXLILopMMm9TDzv0Fhehnx8h1hYyeTM",
+  "1s4sMnbhNOkBzqcQCLbl0D3826VrkDGmgRjKUpjgdt1w",
+  "1yraYxn_iae34BNFQBlfyEamyTyF84QtbQ65Lkq5u7Yk"
+ ],
+ "drives": [
+  "15KxfelZ6cVqLb6S-Ot43FMhyJRGY21iK"
+ ],
+ "appsheet": [
+  "7178d509-6189-451b-a8c1-807b29cdd9ae"
+ ],
+ "pages": [
+  "Ago",
+  "Hiraysin-Ling",
+  "Portal-K3"
+ ],
+ "repos": [],
+ "hosts": {
+  "cdn.tailwindcss.com": 1,
+  "cdn.jsdelivr.net": 1,
+  "unpkg.com": 2,
+  "fonts.googleapis.com": 2,
+  "www.w3.org": 1,
+  "iam.pln.co.id": 1,
+  "...": 2,
+  "osirisai.live": 1,
+  "datastudio.google.com": 3,
+  "docs.google.com": 17,
+  "fransmbeo230799-coder.github.io": 3,
+  "gesitende-cmd.github.io": 6,
+  "csms.pln.co.id": 1,
+  "sites.google.com": 2,
+  "taplink.cc": 1,
+  "shorturl.fm": 2,
+  "lookerstudio.google.com": 4,
+  "bit.ly": 18,
+  "ptpln365-my.sharepoint.com": 1,
+  "drive.google.com": 9,
+  "www.appsheet.com": 1,
+  "wa.me": 1,
+  "www.hik-connect.com": 1,
+  "server.arcgisonline.com": 1,
+  "www.google.com": 1,
+  "script.google.com": 1
+ }
+}
