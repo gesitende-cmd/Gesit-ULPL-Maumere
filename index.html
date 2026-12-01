@@ -9695,7 +9695,7 @@ function toggleMon1Sound() {
     function jalankan() {
         var n = sembunyikan();
         spanduk();
-        window.__safeModeHidden = n;
+        window.__safeModeHidden = document.querySelectorAll('[data-safe-mode="1"]').length;
     }
 
     // jalankan berulang: banyak menu dirender dinamis oleh JS
