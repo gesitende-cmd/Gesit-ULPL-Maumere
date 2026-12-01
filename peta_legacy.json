@@ -1,0 +1,266 @@
+[
+ {
+  "nama": "Sheet Logsheet",
+  "elemen": "iframe",
+  "baris": 2700,
+  "panjang": 376,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "Sheet P0-P5",
+  "elemen": "iframe",
+  "baris": 3417,
+  "panjang": 330,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "Sheet Form MFP",
+  "elemen": "button",
+  "baris": 3654,
+  "panjang": 332,
+  "onclick": true,
+  "id": null
+ },
+ {
+  "nama": "Sheet Form Patroli",
+  "elemen": "button",
+  "baris": 3668,
+  "panjang": 316,
+  "onclick": true,
+  "id": null
+ },
+ {
+  "nama": "Sheet terproteksi",
+  "elemen": "button",
+  "baris": 3871,
+  "panjang": 366,
+  "onclick": true,
+  "id": null
+ },
+ {
+  "nama": "Sheet Laporan BBM",
+  "elemen": "button",
+  "baris": 4518,
+  "panjang": 325,
+  "onclick": true,
+  "id": null
+ },
+ {
+  "nama": "AppSheet Saldo Material",
+  "elemen": "button",
+  "baris": 4549,
+  "panjang": 636,
+  "onclick": true,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTDMautapaga",
+  "elemen": "?",
+  "baris": 3518,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTDNdoriwoy",
+  "elemen": "?",
+  "baris": 3521,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTDPota",
+  "elemen": "?",
+  "baris": 3524,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTDGolobilas",
+  "elemen": "?",
+  "baris": 3527,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTDKomodo",
+  "elemen": "?",
+  "baris": 3530,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTDRinca",
+  "elemen": "?",
+  "baris": 3533,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTMHWaegarit",
+  "elemen": "?",
+  "baris": 3536,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTMHOgi",
+  "elemen": "?",
+  "baris": 3539,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTSSeraya",
+  "elemen": "?",
+  "baris": 3542,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTSBatuTiga",
+  "elemen": "?",
+  "baris": 3545,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTSMessa",
+  "elemen": "?",
+  "baris": 3548,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/AutoCCVPLTSPapagarang",
+  "elemen": "?",
+  "baris": 3551,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/FormPatroliKeamananUIWNTT",
+  "elemen": "?",
+  "baris": 3631,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/KinerjaPLE",
+  "elemen": "?",
+  "baris": 4682,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/LaporanPengusahaanVIPUIWNTT",
+  "elemen": "?",
+  "baris": 4744,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/LaporanPengusahaanVIPUIWNTT",
+  "elemen": "?",
+  "baris": 4775,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/KinerjaPLE",
+  "elemen": "?",
+  "baris": 5065,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "bit.ly: bit.ly/OPHARUIWNTT",
+  "elemen": "?",
+  "baris": 5075,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "GH Pages: gesitende-cmd.github.io/Portal-K3",
+  "elemen": "?",
+  "baris": 2858,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "GH Pages: gesitende-cmd.github.io/Portal-K3",
+  "elemen": "?",
+  "baris": 2871,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "GH Pages: gesitende-cmd.github.io/Portal-K3",
+  "elemen": "?",
+  "baris": 2882,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "GH Pages: gesitende-cmd.github.io/Hiraysin-Ling",
+  "elemen": "?",
+  "baris": 2967,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "GH Pages: gesitende-cmd.github.io/Ago",
+  "elemen": "?",
+  "baris": 3438,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "GH Pages: gesitende-cmd.github.io/Ago",
+  "elemen": "?",
+  "baris": 5071,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "shorturl: shorturl.fm/EzO4E",
+  "elemen": "?",
+  "baris": 3089,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ },
+ {
+  "nama": "shorturl: shorturl.fm/Z4ar1",
+  "elemen": "?",
+  "baris": 3100,
+  "panjang": 0,
+  "onclick": false,
+  "id": null
+ }
+]
