@@ -28,6 +28,37 @@ Tab utama (`setActiveTab`): `home`, `k3`, `lingkungan`, `keamanan`, `laporan`,
 Kartu K3L & KAM → Keselamatan, Kesehatan, Kerja: **Monitoring 1** (dengan tombol spiker
 bisu/nyala), **Monitoring 2**, **Tambah Dashboard**, **Monitoring CSMS**.
 
+## Mode Aman (aktif secara default)
+
+Karena datanya masih milik ULPL Ende, aplikasi berjalan dalam **Mode Aman**: setiap kontrol
+yang menunjuk aset Ende disembunyikan otomatis (19 kontrol — 8 Google Sheets, Drive SMP,
+AppSheet, Portal-K3/Hiraysin-Ling/Ago, bit.ly/shorturl), dan spanduk peringatan muncul di
+bawah layar.
+
+| Tab | Kontrol tampil | Disembunyikan |
+|---|---|---|
+| Dashboard | 31 / 32 | 1 |
+| K3L & KAM | 9 / 12 | 3 |
+| Lingkungan | 4 / 12 | 8 |
+| Keamanan | 19 / 22 | 3 |
+| Laporan | 4 / 4 | 0 |
+| Pemeliharaan | 4 / 8 | 4 |
+| Aset | 1 / 1 | 0 |
+
+Tidak ada yang dihapus — semuanya reversibel:
+
+```js
+// tampilkan semua (matikan mode aman)
+localStorage.setItem('gesit_safe_mode', '0'); location.reload();
+// atau lewat API
+window.gesitSafeMode.matikan();
+```
+
+Tombol **Tampilkan semua** di spanduk melakukan hal yang sama. Untuk menyalakan lagi:
+`window.gesitSafeMode.nyalakan()`.
+
+Matikan Mode Aman hanya setelah aset Ende diganti dengan milik ULPL Maumere.
+
 ## Asal & status
 
 Dibuat sebagai salinan GESIT ULPL Ende (`gesitende-cmd/Gesitulplende`) dengan branding
