@@ -1815,21 +1815,25 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
                                     </div>
                                     <div>
                                         <h2 class="text-white font-bold text-lg leading-tight">PETA KELISTRIKAN ULPL MAUMERE</h2>
-                                        <p class="text-blue-200 text-xs">Peta Jaringan Pembangkit — 11 PLTD · 2 PLTMH · 4 PLTS</p>
+                                        <p class="text-blue-200 text-xs">Peta Jaringan Pembangkit — 5 PLTD · 1 PLTMG · 3 PLTS · 1 Kantor</p>
                                     </div>
                                 </div>
                                 <div class="flex items-center gap-3 flex-wrap">
                                     <div class="flex items-center gap-2 bg-white/10 rounded-lg px-3 py-1.5">
                                         <span class="w-3 h-3 rounded-full bg-yellow-400 inline-block"></span>
-                                        <span class="text-white text-xs font-semibold">11 PLTD</span>
+                                        <span class="text-white text-xs font-semibold">5 PLTD</span>
                                     </div>
                                     <div class="flex items-center gap-2 bg-white/10 rounded-lg px-3 py-1.5">
-                                        <span class="w-3 h-3 rounded-full bg-cyan-400 inline-block"></span>
-                                        <span class="text-white text-xs font-semibold">2 PLTMH</span>
+                                        <span class="w-3 h-3 rounded-full inline-block" style="background:#a855f7;"></span>
+                                        <span class="text-white text-xs font-semibold">1 PLTMG</span>
                                     </div>
                                     <div class="flex items-center gap-2 bg-white/10 rounded-lg px-3 py-1.5">
                                         <span class="w-3 h-3 rounded-full bg-green-400 inline-block"></span>
-                                        <span class="text-white text-xs font-semibold">4 PLTS</span>
+                                        <span class="text-white text-xs font-semibold">3 PLTS</span>
+                                    </div>
+                                    <div class="flex items-center gap-2 bg-white/10 rounded-lg px-3 py-1.5">
+                                        <span class="w-3 h-3 rounded-full bg-red-400 inline-block"></span>
+                                        <span class="text-white text-xs font-semibold">KANTOR</span>
                                     </div>
                                 </div>
                             </div>
@@ -6205,112 +6209,95 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
         // PETA KELISTRIKAN ULPL MAUMERE - MAP INITIALIZATION
         // ============================================================
         
+        // Warna per tipe pembangkit
+        const WARNA_TIPE = {
+            'PLTD': '#f59e0b',
+            'PLTMG': '#a855f7',
+            'PLTMH': '#06b6d4',
+            'PLTS': '#22c55e',
+            'KANTOR': '#ef4444'
+        };
+
         // Data pembangkit ULPL Maumere dengan koordinat
+        // Sumber koordinat: Google Sheets "Monitoring Eviden Kuantitatif UIK Dwipantara" (pubhtml)
+        // Daya (DM/BPM/BPS/CAD) sengaja '-' karena sheet sumber hanya memuat koordinat.
         const pembangkit = [
-            // PLTD
             {
-                id: 'mautapaga', nama: 'PLTD Mautapaga', tipe: 'PLTD',
-                lat: -8.8450913, lng: 121.67163,
-                info: { DM: '2.720 kW', BPM: '-', BPS: '-', CAD: '-' },
-                warna: '#f59e0b', hasPenyulang: true
-            },
-            {
-                id: 'ndoriwoy', nama: 'PLTD Ndoriwoy', tipe: 'PLTD',
-                lat: -8.8835282, lng: 121.51083,
-                info: { DM: '865 kW', BPM: '312 kW', BPS: '200 kW', CAD: '553 kW' },
-                warna: '#f59e0b', hasPenyulang: false
-            },
-            {
-                id: 'faobata', nama: 'PLTD Faobata', tipe: 'PLTD',
-                lat: -8.7851895, lng: 120.98606,
-                info: { DM: '-', BPM: 'Interkoneksi', BPS: 'Interkoneksi', CAD: '-' },
-                warna: '#f59e0b', hasPenyulang: false
-            },
-            {
-                id: 'reok', nama: 'PLTD Reok', tipe: 'PLTD',
-                lat: -8.3101279, lng: 120.48427,
-                info: { DM: '2.100 kW', BPM: '1.680 kW', BPS: '875 kW', CAD: '620 kW' },
-                warna: '#f59e0b', hasPenyulang: false
-            },
-            {
-                id: 'pota', nama: 'PLTD Pota', tipe: 'PLTD',
-                lat: -8.3447624, lng: 120.75639,
-                info: { DM: '1.110 kW', BPM: '745 kW', BPS: '375 kW', CAD: '375 kW' },
-                warna: '#f59e0b', hasPenyulang: false
-            },
-            {
-                id: 'golobilas', nama: 'PLTD Golo Bilas', tipe: 'PLTD',
-                lat: -8.5406869, lng: 119.88640,
-                info: { DM: '300 kW', BPS: 'Interkoneksi', BPM: 'Interkoneksi', CAD: '- kW' },
-                warna: '#f59e0b', hasPenyulang: false
-            },
-            {
-                id: 'komodo', nama: 'PLTD Komodo', tipe: 'PLTD',
-                lat: -8.5879686, lng: 119.49456,
-                info: { DM: '285 kW', BPM: '73 kW', BPS: '112 kW', CAD: '175 kW' },
-                warna: '#f59e0b', hasPenyulang: false
-            },
-            {
-                id: 'rinca', nama: 'PLTD Rinca', tipe: 'PLTD',
-                lat: -8.6199272, lng: 119.78170,
-                info: { DM: '275 kW', BPM: '24 kW', BPS: '45 kW', CAD: '230 kW' },
-                warna: '#f59e0b', hasPenyulang: false
-            },
-            {
-                id: 'waso', nama: 'PLTD Waso', tipe: 'PLTD',
-                lat: -8.6289656, lng: 120.45845,
+                id: 'kantor', nama: 'Kantor ULPL Maumere', tipe: 'KANTOR',
+                lat: -8.5967736, lng: 122.1912636,
+                lokasi: 'Kab. Sikka, Kec. Alok Barat',
                 info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
-                warna: '#f59e0b', hasPenyulang: false
+                warna: WARNA_TIPE['KANTOR'], hasPenyulang: false
             },
             {
-                id: 'nucamolas', nama: 'PLTD Nuca Molas', tipe: 'PLTD',
-                lat: -8.8784894, lng: 120.30213,
-                info: { DM: '112 kW', BPS: '25 kW', BPM: '56 kW', CAD: '56 kW' },
-                warna: '#f59e0b', hasPenyulang: false
+                id: 'waibalun', nama: 'PLTD Waibalun', tipe: 'PLTD',
+                lat: -8.3394254, lng: 122.9446246,
+                lokasi: 'Kec. Larantuka, Flores Timur',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTD'], hasPenyulang: false
             },
             {
-                id: 'messahpltd', nama: 'PLTD Messah', tipe: 'PLTD',
-                lat: -8.5262699, lng: 119.74495,
-                info: { DM: '80 kW', BPM: '-', BPS: '-', CAD: '-' },
-                warna: '#f59e0b', hasPenyulang: false
-            },
-            // PLTMH
-            {
-                id: 'waegarit', nama: 'PLTMH Wae Garit', tipe: 'PLTMH',
-                lat: -8.5881251, lng: 120.43285,
-                info: { DM: '85 kW' },
-                warna: '#06b6d4', hasPenyulang: false
+                id: 'pltmg', nama: 'PLTMG Maumere', tipe: 'PLTMG',
+                lat: -8.6201322, lng: 122.3365868,
+                lokasi: 'Kec. Waigete, Sikka',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTMG'], hasPenyulang: false
             },
             {
-                id: 'ogi', nama: 'PLTMH Ogi', tipe: 'PLTMH',
-                lat: -8.7737792, lng: 121.01048,
-                info: { DM: '60 kW' },
-                warna: '#06b6d4', hasPenyulang: false
-            },
-            // PLTS
-            {
-                id: 'seraya', nama: 'PLTS Seraya', tipe: 'PLTS',
-                lat: -8.3940827, lng: 119.85732,
-                info: { DM: '25 kW' },
-                warna: '#22c55e', hasPenyulang: false
+                id: 'terong', nama: 'PLTD Terong', tipe: 'PLTD',
+                lat: -8.3929495, lng: 123.1189247,
+                lokasi: 'Kec. Adonara Timur',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTD'], hasPenyulang: false
             },
             {
-                id: 'batutiga', nama: 'PLTS Batu Tiga', tipe: 'PLTS',
-                lat: -8.3856029, lng: 120.04629,
-                info: { DM: '16 kW' },
-                warna: '#22c55e', hasPenyulang: false
+                id: 'solortimur', nama: 'PLTD Solor Timur', tipe: 'PLTD',
+                lat: -8.439398, lng: 123.0825529,
+                lokasi: 'Kec. Solor Timur',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTD'], hasPenyulang: false
             },
             {
-                id: 'papagarang', nama: 'PLTS Papagarang', tipe: 'PLTS',
-                lat: -8.5715886, lng: 119.71255,
-                info: { DM: '65 kW' },
-                warna: '#22c55e', hasPenyulang: false
+                id: 'solorbarat', nama: 'PLTS Solor Barat', tipe: 'PLTS',
+                lat: -8.5306264, lng: 122.9355295,
+                lokasi: 'Kec. Solor Barat',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTS'], hasPenyulang: false
             },
             {
-                id: 'messahplts', nama: 'PLTS Messah', tipe: 'PLTS',
-                lat: -8.5262077, lng: 119.74539,
-                info: { DM: '80 kW' },
-                warna: '#22c55e', hasPenyulang: false
+                id: 'lamahora', nama: 'PLTD Lamahora', tipe: 'PLTD',
+                lat: -8.3585925, lng: 123.4652025,
+                lokasi: 'Kec. Nubatukan, Lembata',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTD'], hasPenyulang: false
+            },
+            {
+                id: 'omesuri', nama: 'PLTD Omesuri', tipe: 'PLTD',
+                lat: -8.2316952, lng: 123.7105936,
+                lokasi: 'Kec. Omesuri, Lembata',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTD'], hasPenyulang: false
+            },
+            {
+                id: 'ileape', nama: 'PLTS Ile Ape', tipe: 'PLTS',
+                lat: -8.3189375, lng: 123.3884698,
+                lokasi: 'Kec. Ile Ape, Lembata',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTS'], hasPenyulang: false
+            },
+            {
+                id: 'pemana', nama: 'PLTD Pemana', tipe: 'PLTD',
+                lat: -8.3520777, lng: 122.316983,
+                lokasi: 'Kec. Alok, Sikka',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTD'], hasPenyulang: false
+            },
+            {
+                id: 'palue', nama: 'PLTS Palue', tipe: 'PLTS',
+                lat: -8.3078874, lng: 121.7328531,
+                lokasi: 'Desa Reuwairere, Pulau Palue',
+                info: { DM: '-', BPM: '-', BPS: '-', CAD: '-' },
+                warna: WARNA_TIPE['PLTS'], hasPenyulang: false
             }
         ];
 
@@ -6345,10 +6332,10 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
         function initPetaKelistrikan() {
             if (mapInstance) return;
             
-            // Center di tengah Flores
+            // Center di tengah wilayah ULPL Maumere (Sikka – Flores Timur – Lembata)
             mapInstance = L.map('map-kelistrikan', {
-                center: [-8.65, 120.55],
-                zoom: 9,
+                center: [-8.45, 122.6],
+                zoom: 8,
                 zoomControl: true,
                 doubleClickZoom: false
             });
@@ -6393,13 +6380,13 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
                 const icon = createMarkerIcon(p.tipe, p.hasPenyulang);
                 const marker = L.marker([p.lat, p.lng], { icon });
                 
-                // Popup tooltip
-                const infoRows = Object.entries(p.info).map(([k,v]) => 
-                    `<div class="flex justify-between gap-4 text-xs py-0.5">
-                        <span class="text-slate-500 font-medium">${k}</span>
-                        <span class="font-semibold text-slate-800">${v}</span>
-                    </div>`
-                ).join('');
+                // Popup: tampilkan lokasi, bukan tabel daya kosong
+                const infoRows = p.lokasi
+                    ? `<div class="text-xs py-0.5" style="line-height:1.35;">
+                           <span class="text-slate-500 font-medium">Lokasi</span><br>
+                           <span class="font-semibold text-slate-800">${p.lokasi}</span>
+                       </div>`
+                    : '';
 
                 const popupContent = `
                     <div class="text-center" style="min-width:180px">
