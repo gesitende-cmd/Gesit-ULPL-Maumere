@@ -3274,77 +3274,29 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
                 <!-- TAB PEMELIHARAAN -->
                 <div id="tab-pemeliharaan" class="tab-content hidden">
 
-                    <!-- Header -->
-                    <div class="flex items-center justify-between mb-4">
-                        <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
-                            <span class="w-2 h-7 bg-emerald-600 rounded-full inline-block"></span>
-                            Monitoring P0-P5 UPK & ULPL Maumere
-                        </h2>
-                        <button onclick="document.getElementById('modal-pw-p0p5').classList.remove('hidden')"
+                    <!-- SiP-PLTD: Realisasi Pemeliharaan ULPL Maumere -->
+                    <div class="mb-4 flex items-start justify-between flex-wrap gap-3">
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
+                                <span class="w-2 h-7 bg-emerald-600 rounded-full inline-block"></span>
+                                Realisasi Pemeliharaan P1-P5
+                            </h2>
+                            <p class="text-slate-500 text-sm mt-1">SiP-PLTD &middot; Sistem Pelaporan Pemeliharaan Mesin PLTD &mdash; ULPL Maumere</p>
+                        </div>
+                        <a href="https://ulplmaumere26.github.io/realisasipemeliharaanPLM/" target="_blank" rel="noopener"
                            class="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white text-sm font-semibold rounded-lg shadow transition-all hover:shadow-md active:scale-95">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
                             </svg>
-                            Buka & Edit di Google Sheets
-                        </button>
-
-                        <!-- Modal Password P0-P5 -->
-                        <div id="modal-pw-p0p5" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm z-[99999] flex items-center justify-center p-4"
-                             onclick="if(event.target===this){this.classList.add('hidden');document.getElementById('pw-p0p5-input').value='';document.getElementById('pw-p0p5-error').classList.add('hidden')}">
-                            <div class="bg-white rounded-2xl shadow-2xl w-full max-w-sm p-6" onclick="event.stopPropagation()">
-                                <!-- Header -->
-                                <div class="flex items-center gap-3 mb-5">
-                                    <div class="w-10 h-10 bg-emerald-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                                        <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
-                                        </svg>
-                                    </div>
-                                    <div>
-                                        <h3 class="font-bold text-slate-800 text-base">Akses Monitoring P0-P5</h3>
-                                        <p class="text-slate-400 text-xs">Masukkan password untuk membuka & edit</p>
-                                    </div>
-                                    <button onclick="document.getElementById('modal-pw-p0p5').classList.add('hidden');document.getElementById('pw-p0p5-input').value='';document.getElementById('pw-p0p5-error').classList.add('hidden')"
-                                        class="ml-auto text-slate-400 hover:text-slate-600 p-1 rounded-lg hover:bg-slate-100 transition-colors">
-                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-                                    </button>
-                                </div>
-                                <!-- Input -->
-                                <div class="mb-3">
-                                    <label class="block text-xs font-semibold text-slate-600 mb-1.5">Password</label>
-                                    <div class="relative">
-                                        <input id="pw-p0p5-input" type="password" placeholder="Masukkan password..."
-                                            class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:border-transparent pr-10"
-                                            onkeydown="if(event.key==='Enter')checkPwP0P5()"/>
-                                        <button onclick="const i=document.getElementById('pw-p0p5-input');i.type=i.type==='password'?'text':'password'"
-                                            class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600">
-                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
-                                        </button>
-                                    </div>
-                                    <div id="pw-p0p5-error" class="hidden mt-2 flex items-center gap-1.5 text-red-600 text-xs">
-                                        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
-                                        Password salah. Silakan coba lagi.
-                                    </div>
-                                </div>
-                                <!-- Buttons -->
-                                <div class="flex gap-2 mt-4">
-                                    <button onclick="document.getElementById('modal-pw-p0p5').classList.add('hidden');document.getElementById('pw-p0p5-input').value='';document.getElementById('pw-p0p5-error').classList.add('hidden')"
-                                        class="flex-1 px-4 py-2.5 border border-slate-300 text-slate-600 rounded-xl text-sm font-semibold hover:bg-slate-50 transition-colors">
-                                        Batal
-                                    </button>
-                                    <button onclick="checkPwP0P5()"
-                                        class="flex-1 px-4 py-2.5 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white rounded-xl text-sm font-semibold shadow transition-all active:scale-95">
-                                        Buka
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
+                            Buka di Tab Baru
+                        </a>
                     </div>
 
-                    <!-- Spreadsheet Embed -->
                     <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-200">
-                        <div class="w-full" style="height: 78vh;">
+                        <div class="w-full" style="height: 82vh;">
                             <iframe
-                                src="https://docs.google.com/spreadsheets/d/1yraYxn_iae34BNFQBlfyEamyTyF84QtbQ65Lkq5u7Yk/htmlview?gid=683982539"
+                                id="sipPltdFrame"
+                                src="https://ulplmaumere26.github.io/realisasipemeliharaanPLM/"
                                 style="width:100%; height:100%; border:none;"
                                 allowfullscreen
                                 loading="lazy">
@@ -3352,12 +3304,11 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
                         </div>
                     </div>
 
-                    <!-- Footer info -->
-                    <div class="mt-3 flex items-center gap-2 text-xs text-slate-400">
-                        <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <div class="mt-3 flex items-start gap-2 text-xs text-slate-400">
+                        <svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
                         </svg>
-                        Tampilan di sini hanya untuk melihat data. Klik <strong class="text-emerald-600 mx-1">Buka & Edit di Google Sheets</strong> untuk mengedit langsung.
+                        <span>Aplikasi SiP-PLTD meminta username &amp; password sendiri. Bila area di atas kosong atau diblokir, gunakan tombol <strong class="text-emerald-600 mx-1">Buka di Tab Baru</strong>.</span>
                     </div>
 
                     <!-- Menu lainnya -->
@@ -4033,55 +3984,6 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
                 <button type="button" onclick="openCctvWindow()" class="w-full mt-2 py-3 rounded-xl bg-gradient-to-r from-slate-700 to-slate-900 hover:from-slate-800 hover:to-black text-white font-bold text-sm shadow-lg transition-all">
                     Buka CCTV
                 </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Modal Password Monitoring P0-P5 UPK -->
-    <div id="p0p5UPKPasswordModal" class="modal-overlay">
-        <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full">
-            <div class="bg-gradient-to-r from-emerald-600 to-green-700 p-6 rounded-t-2xl">
-                <div class="flex items-center justify-between">
-                    <div class="flex items-center gap-3">
-                        <div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center">
-                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
-                            </svg>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-bold text-white">Akses Monitoring P0-P5 UPK</h3>
-                            <p class="text-emerald-100 text-sm">Area Terbatas</p>
-                        </div>
-                    </div>
-                    <button onclick="closeP0P5UPKPasswordModal()" class="text-white hover:bg-white/20 p-2 rounded-lg transition-colors">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-            <div class="p-6">
-                <label class="block text-slate-700 font-medium mb-2">Password</label>
-                <input
-                    type="password"
-                    id="p0p5UPKPasswordInput"
-                    placeholder="Masukkan password"
-                    class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:border-emerald-500 focus:ring-emerald-200 transition-all"
-                />
-                <div id="p0p5UPKPasswordError" class="hidden text-rose-600 text-sm mt-2 flex items-center gap-1">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-                    </svg>
-                    Password salah. Silakan coba lagi.
-                </div>
-                <div class="flex gap-3 mt-6">
-                    <button onclick="closeP0P5UPKPasswordModal()" class="flex-1 px-4 py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-lg transition-colors">
-                        Batal
-                    </button>
-                    <button onclick="handleP0P5UPKPasswordSubmit()" class="flex-1 px-4 py-3 bg-gradient-to-r from-emerald-600 to-green-700 hover:from-emerald-700 hover:to-green-800 text-white font-bold rounded-lg transition-all">
-                        Buka
-                    </button>
-                </div>
             </div>
         </div>
     </div>
@@ -4998,7 +4900,7 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
 
             // Sub-menu Pemeliharaan
             { label: 'Gudang Online', parent: 'Pemeliharaan', type: 'submenu', icon: '📊', action: () => window.open('https://gesitende-cmd.github.io/Ago/', '_blank') },
-            { label: 'Monitoring P0-P5 UPK', parent: 'Pemeliharaan', type: 'submenu', icon: '🔐', action: () => document.getElementById('p0p5UPKPasswordModal').classList.add('active') },
+            { label: 'Realisasi Pemeliharaan P1-P5', parent: 'Pemeliharaan', type: 'submenu', icon: '🔧', action: () => setActiveTab('pemeliharaan') },
             { label: 'Jadwal P0-P5 ULPL Maumere', parent: 'Pemeliharaan', type: 'submenu', icon: '📅', action: () => setActiveTab('pemeliharaan') },
             { label: 'Database Har', parent: 'Pemeliharaan', type: 'submenu', icon: '🗂️', action: () => openDatabaseHarModal() },
             { label: 'Dashboard OP HAR UIW NTT', parent: 'Pemeliharaan', type: 'submenu', icon: '📊', action: () => window.open('https://bit.ly/OPHARUIWNTT', '_blank') },
@@ -5870,22 +5772,6 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
             }
         }
 
-        function closeP0P5UPKPasswordModal() {
-            document.getElementById('p0p5UPKPasswordModal').classList.remove('active');
-            document.getElementById('p0p5UPKPasswordInput').value = '';
-            document.getElementById('p0p5UPKPasswordError').classList.add('hidden');
-        }
-
-        function handleP0P5UPKPasswordSubmit() {
-            const password = document.getElementById('p0p5UPKPasswordInput').value;
-            if (password === '300925') {
-                closeP0P5UPKPasswordModal();
-                window.open('https://docs.google.com/spreadsheets/d/1yraYxn_iae34BNFQBlfyEamyTyF84QtbQ65Lkq5u7Yk/edit?gid=683982539#gid=683982539', '_blank');
-            } else {
-                document.getElementById('p0p5UPKPasswordError').classList.remove('hidden');
-            }
-        }
-
         function showKegiatanUsahaPassword() {
             document.getElementById('kegiatanUsahaPasswordModal').classList.add('active');
         }
@@ -6075,10 +5961,6 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
         // Enter key handlers
         document.getElementById('rkapPasswordInput').addEventListener('keypress', function(e) {
             if (e.key === 'Enter') handleRKAPPasswordSubmit();
-        });
-
-        document.getElementById('p0p5UPKPasswordInput').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') handleP0P5UPKPasswordSubmit();
         });
 
         document.getElementById('kegiatanUsahaPasswordInput').addEventListener('keypress', function(e) {
@@ -7528,21 +7410,6 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
         }
 
         // Password untuk Monitoring P0-P5
-        function checkPwP0P5() {
-            const input = document.getElementById('pw-p0p5-input');
-            const errEl = document.getElementById('pw-p0p5-error');
-            if (input.value === '123456') {
-                document.getElementById('modal-pw-p0p5').classList.add('hidden');
-                input.value = '';
-                errEl.classList.add('hidden');
-                window.open('https://docs.google.com/spreadsheets/d/1yraYxn_iae34BNFQBlfyEamyTyF84QtbQ65Lkq5u7Yk/edit?gid=683982539#gid=683982539', '_blank');
-            } else {
-                errEl.classList.remove('hidden');
-                input.value = '';
-                input.focus();
-            }
-        }
-
         // Password untuk Buka di Google Sheets - Data Penyulang
         function checkPwPenyulang() {
             const input = document.getElementById('pw-penyulang-input');
@@ -9527,9 +9394,9 @@ function toggleMon1Sound() {
        localStorage.setItem('gesit_safe_mode','1'); location.reload();
    ========================================================================== */
 (function () {
-    var LEGACY = ['openRKAP', 'handleRKAPPasswordSubmit', 'openKegiatanUsaha', 'handleKegiatanUsahaPasswordSubmit', 'openLogsheet', 'checkPwP0P5', 'handleP0P5UPKPasswordSubmit', 'openAutoApproval', 'openDriveFolder', 'openDatabaseHar', 'openPenyulang', 'requestProtectedLink'];
+    var LEGACY = ['openRKAP', 'handleRKAPPasswordSubmit', 'openKegiatanUsaha', 'handleKegiatanUsahaPasswordSubmit', 'openLogsheet', 'openAutoApproval', 'openDriveFolder', 'openDatabaseHar', 'openPenyulang', 'requestProtectedLink'];
 
-    var LEGACY_IDS = ['1bIcOaogNGC5LBik9Tu7qCmEkKMerGs-GtQ9HViW-kxU', '1yraYxn_iae34BNFQBlfyEamyTyF84QtbQ65Lkq5u7Yk', '1IEG5ko7XfSY-Ir9KkZK4G2K--ILPvF59', '1pprMG7uLUCsZAXLILopMMm9TDzv0Fhehnx8h1hYyeTM', '1TBj7WZqjNbmQHI5y9xf2iI_NWvD-i7XO', '11SSQWZuX9HLARG87Hf5lEiBi7ksDKyAu7Rh2NJx-5hg', '1PLkg3ZKPrj3XsUKZvbg4CziuwCAbOc-kEvIaJnc0fIA', '1s4sMnbhNOkBzqcQCLbl0D3826VrkDGmgRjKUpjgdt1w', '15KxfelZ6cVqLb6S-Ot43FMhyJRGY21iK', '7178d509-6189-451b-a8c1-807b29cdd9ae', 'gesitende-cmd.github.io/Portal-K3', 'gesitende-cmd.github.io/Hiraysin-Ling', 'gesitende-cmd.github.io/Ago', 'bit.ly/', 'shorturl.fm/'];
+    var LEGACY_IDS = ['1bIcOaogNGC5LBik9Tu7qCmEkKMerGs-GtQ9HViW-kxU', '1IEG5ko7XfSY-Ir9KkZK4G2K--ILPvF59', '1pprMG7uLUCsZAXLILopMMm9TDzv0Fhehnx8h1hYyeTM', '1TBj7WZqjNbmQHI5y9xf2iI_NWvD-i7XO', '11SSQWZuX9HLARG87Hf5lEiBi7ksDKyAu7Rh2NJx-5hg', '1PLkg3ZKPrj3XsUKZvbg4CziuwCAbOc-kEvIaJnc0fIA', '1s4sMnbhNOkBzqcQCLbl0D3826VrkDGmgRjKUpjgdt1w', '15KxfelZ6cVqLb6S-Ot43FMhyJRGY21iK', '7178d509-6189-451b-a8c1-807b29cdd9ae', 'gesitende-cmd.github.io/Portal-K3', 'gesitende-cmd.github.io/Hiraysin-Ling', 'gesitende-cmd.github.io/Ago', 'bit.ly/', 'shorturl.fm/'];
 
     function safeModeOn() {
         try {
