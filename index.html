@@ -4392,6 +4392,37 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
                     </div>
                 </button>
 
+                <!-- Laporan BBM Maumere (SiP-BBM ULPL Maumere) -->
+                <button onclick="window.open('https://ulplmaumere26.github.io/monitoringbbmulplmaumere/', '_blank')" class="w-full p-6 bg-gradient-to-r from-rose-50 to-orange-50 hover:from-rose-100 hover:to-orange-100 rounded-xl border-2 border-rose-300 hover:border-rose-400 transition-all group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-16 h-16 bg-gradient-to-br from-rose-600 to-orange-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:-rotate-6 transition-all">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1 text-left">
+                            <div class="flex items-center gap-2 mb-1">
+                                <h4 class="text-lg font-bold text-rose-900">Laporan BBM Maumere</h4>
+                                <span class="px-2 py-0.5 bg-rose-600 text-white text-xs font-bold rounded-full">DASHBOARD</span>
+                            </div>
+                            <p class="text-rose-700 text-sm">Monitoring BBM PLTD tersebar ULPL Maumere</p>
+                            <div class="flex items-center gap-3 text-xs mt-2">
+                                <div class="flex items-center gap-1">
+                                    <svg class="w-3 h-3 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                                    </svg>
+                                    <span class="text-slate-600 font-medium">Aplikasi Web</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <svg class="w-6 h-6 text-rose-600 group-hover:text-orange-600 group-hover:scale-110 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                            </svg>
+                        </div>
+                    </div>
+                </button>
+
                 <!-- Monitoring Saldo Material -->
                 <button onclick="window.open('https://www.appsheet.com/start/7178d509-6189-451b-a8c1-807b29cdd9ae?platform=desktop#appName=06LAETAEnde-1001999403&vss=H4sIAAAAAAAAA63Pvw7CIBAG8FcxN_MErMbBmLrUuIjDWa6GSKEBqjaEd_fqnzg52ZGPy---y3A1dKsTNheQh_x9bWgECVnBbuxJgVSw9C4FbxUIBVvsXmHlnUk-GHde1Gi1X1SYKBjksQLlKD5goggy_-nJmfsJMJpcMq2hMOETxegb4u-J4eAnAkVANyQ8WXreyEgpnLW-GSLpPZedo2Rcu9W9R6crr3lHizZSeQAiBjdmugEAAA==&view=Monitoring%20Saldo%20Material', '_blank')" class="w-full p-6 bg-gradient-to-r from-emerald-50 to-teal-50 hover:from-emerald-100 hover:to-teal-100 rounded-xl border-2 border-emerald-300 hover:border-emerald-400 transition-all group">
                     <div class="flex items-center gap-4">
@@ -4902,6 +4933,7 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
             // Sub-menu Operasi
             { label: 'RABP', parent: 'Operasi', type: 'submenu', icon: '🔐', action: () => { setActiveTab('laporan'); setTimeout(() => showRABPPassword(), 200); } },
             { label: 'Laporan Reguler', parent: 'Operasi', type: 'submenu', icon: '📋', action: () => { setActiveTab('laporan'); setTimeout(() => showLaporanRegulerModal(), 200); } },
+            { label: 'Laporan BBM Maumere', parent: 'Laporan Reguler', type: 'submenu', icon: '⛽', action: () => window.open('https://ulplmaumere26.github.io/monitoringbbmulplmaumere/', '_blank') },
             { label: 'Monitoring Pembangkit', parent: 'Operasi', type: 'submenu', icon: '⚡', action: () => { setActiveTab('laporan'); setTimeout(() => showMonPembangkitModal(), 200); } },
             { label: 'Monitoring PLTD', parent: 'Monitoring Pembangkit', type: 'submenu', icon: '🛢️', action: () => { setActiveTab('laporan'); setTimeout(() => { showMonPembangkitModal(); togglePltdList(); }, 200); } },
             { label: 'BA BBM', parent: 'Monitoring PLTD', type: 'submenu', icon: '🛢️', action: () => { setActiveTab('laporan'); setTimeout(() => openDriveFolder(FOLDER_BA_BBM, 'BA BBM', 'Monitoring PLTD'), 200); } },
