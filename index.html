@@ -3314,15 +3314,16 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
                     <!-- Menu lainnya -->
                     <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
 
-                        <!-- Gudang Online -->
-                        <button onclick="window.open('https://gesitende-cmd.github.io/Ago/', '_blank')" class="bg-white rounded-xl shadow p-5 text-left hover-lift transition-all border border-slate-200 hover:border-emerald-400 flex items-center gap-4">
+                        <!-- Gudang Online (AGO Maumere) -->
+                        <button onclick="window.open('https://stokgudangulplmaumere.web.id/login', '_blank')" class="bg-white rounded-xl shadow p-5 text-left hover-lift transition-all border border-slate-200 hover:border-emerald-400 flex items-center gap-4">
                             <div class="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0">
                                 <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
                                 </svg>
                             </div>
                             <div>
-                                <h3 class="font-bold text-slate-800">Gudang Online</h3>
+                                <h3 class="font-bold text-slate-800">AGO Maumere</h3>
+                                <p class="text-slate-500 text-xs mt-0.5">Stok Gudang Material ULPL Maumere</p>
                             </div>
                             <svg class="w-4 h-4 text-emerald-400 ml-auto flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
@@ -4899,7 +4900,7 @@ html[data-view="mobile"] .au-time { font-size: 1.4rem; }
             { label: 'SOP ULPL Maumere', parent: 'Arsip Dokumen > SOP', type: 'submenu', icon: '📝', action: () => openDriveFolder('1QEwYQnTLe0_BCHOAaIY31Z8ObE5Jn6jQ', 'SOP ULPL Maumere') },
 
             // Sub-menu Pemeliharaan
-            { label: 'Gudang Online', parent: 'Pemeliharaan', type: 'submenu', icon: '📊', action: () => window.open('https://gesitende-cmd.github.io/Ago/', '_blank') },
+            { label: 'AGO Maumere', parent: 'Pemeliharaan', type: 'submenu', icon: '📦', action: () => window.open('https://stokgudangulplmaumere.web.id/login', '_blank') },
             { label: 'Realisasi Pemeliharaan P1-P5', parent: 'Pemeliharaan', type: 'submenu', icon: '🔧', action: () => setActiveTab('pemeliharaan') },
             { label: 'Jadwal P0-P5 ULPL Maumere', parent: 'Pemeliharaan', type: 'submenu', icon: '📅', action: () => setActiveTab('pemeliharaan') },
             { label: 'Database Har', parent: 'Pemeliharaan', type: 'submenu', icon: '🗂️', action: () => openDatabaseHarModal() },
